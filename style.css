@@ -494,27 +494,103 @@ a {
     gap: 26px 32px;
 }
 
-.liste-langues {
-    margin: 0;
-    padding: 0;
-    list-style: none;
+.but-grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 18px 0;
 }
 
-.liste-langues li {
+.but-tuile {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 7px 0;
-    border-bottom: 2px dashed rgba(49, 24, 15, 0.12);
-    font-weight: 700;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+    border: 2px solid rgba(49, 24, 15, 0.14);
+    border-radius: 16px;
+    background: var(--fond);
+    color: var(--encre);
+    text-decoration: none;
+    transition: border-color 0.25s ease;
 }
 
-.niveau {
-    padding: 2px 12px;
-    border-radius: 30px;
-    background: var(--encre);
-    color: var(--fond);
+.but-tuile:hover {
+    border-color: var(--accent);
+}
+
+.but-code {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+}
+
+.but-nom {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.but-barre {
+    display: flex;
+    height: 8px;
+    margin: 6px 0 2px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: rgba(49, 24, 15, 0.08);
+}
+
+.but-acquis,
+.but-en-cours {
+    display: inline-block;
+    height: 100%;
+}
+
+.but-acquis {
+    background: var(--accent);
+}
+
+.but-en-cours {
+    background: var(--accent-clair);
+}
+
+.but-chiffres {
+    font-weight: 700;
     font-size: 0.8rem;
+}
+
+.but-pied {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.card .but-legende {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: var(--encre-douce);
+}
+
+.but-legende span {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+}
+
+.but-legende .but-en-cours {
+    margin-left: 10px;
+}
+
+.bloc-large {
+    grid-column: 1 / -1;
 }
 
 .frise {
@@ -610,7 +686,7 @@ a {
     user-select: none;
 }
 
-.ligne {
+.line {
     height: 2px;
     margin-top: -1px;
     background-color: rgba(163, 107, 70, 0.55);
@@ -636,21 +712,12 @@ html.mode-3d .world {
     transform-style: preserve-3d;
 }
 
-html.mode-3d .groupe {
+html.mode-3d .card,
+html.mode-3d .decor,
+html.mode-3d .line {
     position: absolute;
     top: 50%;
     left: 50%;
-    width: 0;
-    height: 0;
-    transform-style: preserve-3d;
-}
-
-html.mode-3d .groupe > .card,
-html.mode-3d .decor,
-html.mode-3d .ligne {
-    position: absolute;
-    top: 0;
-    left: 0;
 }
 
 html.mode-3d .card {
@@ -659,7 +726,7 @@ html.mode-3d .card {
 }
 
 html.mode-3d .decor,
-html.mode-3d .ligne {
+html.mode-3d .line {
     opacity: 0;
 }
 
@@ -693,7 +760,7 @@ html:not(.mode-3d) .world {
 }
 
 html:not(.mode-3d) .decor,
-html:not(.mode-3d) .ligne {
+html:not(.mode-3d) .line {
     display: none;
 }
 
@@ -782,6 +849,10 @@ html:not(.mode-3d) .chapitre::after {
 
     .grille-2 {
         grid-template-columns: 1fr;
+    }
+
+    .but-grille {
+        grid-template-columns: 1fr 1fr;
     }
 }
 

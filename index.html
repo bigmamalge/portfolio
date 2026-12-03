@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=3">
 
     <script>
     (function () {
@@ -52,7 +52,7 @@
         "url": "https://daulnymalone.fr/",
         "image": "https://daulnymalone.fr/photoprofil.png",
         "alumniOf": "IUT de Laval",
-        "sameAs": ["https://github.com/bigmamalge"]
+        "sameAs": ["https://www.linkedin.com/in/malone-daulny-455993392/", "https://github.com/bigmamalge"]
     }
     </script>
 </head>
@@ -70,6 +70,7 @@
             <a href="#apropos">À propos</a>
             <a href="#projets">Projets</a>
             <a href="#competences">Compétences</a>
+            <a href="#but">BUT</a>
             <a href="#parcours">Parcours</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -81,309 +82,314 @@
         <div class="camera">
             <div class="world">
 
-                <div class="groupe" data-x="0" data-y="0" data-z="0">
-                    <article class="card card-hero station" id="accueil">
-                        <div class="hero">
-                            <img class="hero-photo" src="photoprofil.png" alt="Portrait de Malone Daulny" width="200" height="200">
-                            <div class="hero-texte">
-                                <p class="statut"><span class="pastille" aria-hidden="true"></span>Recherche un stage · 12 avril → 2 juillet 2027</p>
-                                <h1 class="nom">Malone Daulny</h1>
-                                <p class="role">Développeur fullstack, orienté back-end</p>
-                                <p>Étudiant en 2<sup>e</sup> année de BUT Informatique à l'IUT de Laval, je conçois des applications web et logicielles, de la base de données jusqu'à l'interface.</p>
-                                <div class="actions">
-                                    <a class="bouton bouton-plein" href="#projets">Voir mes projets</a>
-                                    <a class="bouton" href="cvVideo/">CV vidéo</a>
-                                    <a class="bouton" href="#contact">Me contacter</a>
-                                </div>
+                <article class="card card-hero" id="accueil" data-x="0" data-y="0" data-z="0">
+                    <div class="hero">
+                        <img class="hero-photo" src="photoprofil.png" alt="Portrait de Malone Daulny" width="200" height="200">
+                        <div class="hero-texte">
+                            <p class="statut"><span class="pastille" aria-hidden="true"></span>Recherche un stage · 12 avril → 2 juillet 2027</p>
+                            <h1 class="nom">Malone Daulny</h1>
+                            <p class="role">Développeur fullstack, orienté back-end</p>
+                            <p>Étudiant en 2<sup>e</sup> année de BUT Informatique à l'IUT de Laval, je conçois des applications web et logicielles, de la base de données jusqu'à l'interface.</p>
+                            <div class="actions">
+                                <a class="bouton bouton-plein" href="#projets">Voir mes projets</a>
+                                <a class="bouton" href="cvVideo/">CV vidéo</a>
+                                <a class="bouton" href="#contact">Me contacter</a>
                             </div>
                         </div>
-                        <p class="indice-defilement" aria-hidden="true">Faites défiler pour avancer <span>↓</span></p>
-                    </article>
-                    <span class="decor" aria-hidden="true" data-x="-800" data-y="-230" data-z="-380">Java</span>
-                    <span class="decor" aria-hidden="true" data-x="-960" data-y="150" data-z="-620">PHP</span>
-                    <span class="decor" aria-hidden="true" data-x="-660" data-y="320" data-z="-220">SQL</span>
-                    <span class="decor" aria-hidden="true" data-x="820" data-y="-280" data-z="-450">C++</span>
-                    <span class="decor" aria-hidden="true" data-x="980" data-y="110" data-z="-640">Python</span>
-                    <span class="decor" aria-hidden="true" data-x="680" data-y="320" data-z="-260">HTML/CSS</span>
-                </div>
+                    </div>
+                    <p class="indice-defilement" aria-hidden="true">Faites défiler pour avancer <span>↓</span></p>
+                </article>
+                <span class="decor" aria-hidden="true" id="d0l1" data-connect-to="d0l2" data-x="-780" data-y="-240" data-z="-380">Java</span>
+                <span class="decor" aria-hidden="true" id="d0l2" data-connect-to="d0l3" data-x="-1050" data-y="120" data-z="-800">PHP</span>
+                <span class="decor" aria-hidden="true" id="d0l3" data-x="-640" data-y="330" data-z="-220">SQL</span>
+                <span class="decor" aria-hidden="true" id="d0r1" data-connect-to="d0r2" data-x="800" data-y="-290" data-z="-450">C++</span>
+                <span class="decor" aria-hidden="true" id="d0r2" data-connect-to="d0r3" data-x="1150" data-y="90" data-z="-950">Python</span>
+                <span class="decor" aria-hidden="true" id="d0r3" data-x="660" data-y="320" data-z="-260">HTML/CSS</span>
 
-                <div class="groupe" data-x="1100" data-y="-250" data-z="-3200">
-                    <section class="card card-moyenne station" id="apropos">
-                        <h2>À propos</h2>
-                        <blockquote class="citation">Le développement n'est pas qu'une question de lignes de code&nbsp;: c'est un moyen de créer des solutions concrètes, qui ont un vrai impact.</blockquote>
-                        <p>J'ai de bonnes bases en front-end, mais mon domaine de prédilection, c'est le <strong>back-end</strong>&nbsp;: développer en Java ou en PHP, créer des API REST, concevoir et exploiter des bases de données. J'aime construire l'architecture et la logique qui font tourner un projet.</p>
-                        <p>En dehors des cours, je suis un touche-à-tout&nbsp;: impression 3D, montages électroniques avec Arduino, applications personnelles. J'aime comprendre les systèmes en profondeur, du matériel jusqu'au logiciel.</p>
-                        <ul class="etiquettes etiquettes-pleines" aria-label="Qualités">
-                            <li>Curieux</li><li>Autonome</li><li>Rigoureux</li><li>Force de proposition</li><li>Investi</li>
-                        </ul>
-                    </section>
-                    <span class="decor" aria-hidden="true" data-x="-780" data-y="-230" data-z="-380">Curieux</span>
-                    <span class="decor" aria-hidden="true" data-x="-940" data-y="150" data-z="-620">Arduino</span>
-                    <span class="decor" aria-hidden="true" data-x="-640" data-y="330" data-z="-220">Autonome</span>
-                    <span class="decor" aria-hidden="true" data-x="800" data-y="-280" data-z="-450">Impression 3D</span>
-                    <span class="decor" aria-hidden="true" data-x="960" data-y="110" data-z="-640">Rigoureux</span>
-                    <span class="decor" aria-hidden="true" data-x="660" data-y="320" data-z="-260">Investi</span>
-                </div>
+                <section class="card card-moyenne" id="apropos" data-x="0" data-y="0" data-z="-3000">
+                    <h2>À propos</h2>
+                    <blockquote class="citation">Le développement n'est pas qu'une question de lignes de code&nbsp;: c'est un moyen de créer des solutions concrètes, qui ont un vrai impact.</blockquote>
+                    <p>J'ai de bonnes bases en front-end, mais mon domaine de prédilection, c'est le <strong>back-end</strong>&nbsp;: développer en Java ou en PHP, créer des API REST, concevoir et exploiter des bases de données. J'aime construire l'architecture et la logique qui font tourner un projet.</p>
+                    <p>En dehors des cours, je suis un touche-à-tout&nbsp;: impression 3D, montages électroniques avec Arduino, applications personnelles. J'aime comprendre les systèmes en profondeur, du matériel jusqu'au logiciel.</p>
+                    <ul class="etiquettes etiquettes-pleines" aria-label="Qualités">
+                        <li>Curieux</li><li>Autonome</li><li>Rigoureux</li><li>Force de proposition</li><li>Investi</li>
+                    </ul>
+                </section>
+                <span class="decor" aria-hidden="true" id="d1l1" data-connect-to="d1l2" data-x="-780" data-y="-240" data-z="-3380">Curieux</span>
+                <span class="decor" aria-hidden="true" id="d1l2" data-connect-to="d1l3" data-x="-1050" data-y="120" data-z="-3800">Arduino</span>
+                <span class="decor" aria-hidden="true" id="d1l3" data-x="-640" data-y="330" data-z="-3220">Autonome</span>
+                <span class="decor" aria-hidden="true" id="d1r1" data-connect-to="d1r2" data-x="800" data-y="-290" data-z="-3450">Impression 3D</span>
+                <span class="decor" aria-hidden="true" id="d1r2" data-connect-to="d1r3" data-x="1150" data-y="90" data-z="-3950">Rigoureux</span>
+                <span class="decor" aria-hidden="true" id="d1r3" data-x="660" data-y="320" data-z="-3260">Investi</span>
 
                 <h2 class="chapitre" id="projets">Projets</h2>
 
-                <div class="groupe" data-x="-200" data-y="350" data-z="-6400">
-                    <article class="card card-projet station" id="projet-daro">
-                        <p class="surtitre"><span class="numero">01</span>Projet personnel · 2026</p>
-                        <h3>DaRo</h3>
-                        <p class="accroche">Mon espace de travail tout-en-un, façon Notion</p>
-                        <p>Une application web que j'utilise au quotidien&nbsp;: pages et éditeur par blocs, boîtes mail, notebooks Python, et un suivi de candidatures qui génère CV et lettres de motivation en PDF. C'est avec elle que je mène ma recherche de stage.</p>
-                        <ul class="points">
-                            <li>Serveur Node.js&nbsp;: comptes, double authentification, données chiffrées en <span class="insecable">AES-256-GCM</span></li>
-                            <li>Mails en IMAP / SMTP, Python dans le navigateur (Pyodide), transcription audio (Whisper)</li>
-                            <li>Assistant IA intégré (API Claude) et connecteur MCP pour agir dans l'application</li>
-                            <li>Tests unitaires (Vitest) et de bout en bout (Playwright)</li>
-                        </ul>
-                        <ul class="etiquettes" aria-label="Technologies">
-                            <li>React</li><li>TypeScript</li><li>Node.js</li><li>Vite</li><li>Tailwind CSS</li><li>Playwright</li>
-                        </ul>
-                        <p class="depot">Code privé</p>
-                    </article>
-                    <span class="decor" aria-hidden="true" data-x="-780" data-y="-230" data-z="-380">React</span>
-                    <span class="decor" aria-hidden="true" data-x="-940" data-y="150" data-z="-620">Node.js</span>
-                    <span class="decor" aria-hidden="true" data-x="-640" data-y="330" data-z="-220">AES-256</span>
-                    <span class="decor" aria-hidden="true" data-x="800" data-y="-280" data-z="-450">TypeScript</span>
-                    <span class="decor" aria-hidden="true" data-x="960" data-y="110" data-z="-640">MCP</span>
-                    <span class="decor" aria-hidden="true" data-x="660" data-y="320" data-z="-260">Playwright</span>
-                </div>
+                <article class="card card-projet" id="projet-daro" data-x="0" data-y="0" data-z="-6000">
+                    <p class="surtitre"><span class="numero">01</span>Projet personnel · 2026</p>
+                    <h3>DaRo</h3>
+                    <p class="accroche">Mon espace de travail tout-en-un, façon Notion</p>
+                    <p>Une application web que j'utilise au quotidien&nbsp;: pages et éditeur par blocs, boîtes mail, notebooks Python, et un suivi de candidatures qui génère CV et lettres de motivation en PDF. C'est avec elle que je mène ma recherche de stage.</p>
+                    <ul class="points">
+                        <li>Serveur Node.js&nbsp;: comptes, double authentification, données chiffrées en <span class="insecable">AES-256-GCM</span></li>
+                        <li>Mails en IMAP / SMTP, Python dans le navigateur (Pyodide), transcription audio (Whisper)</li>
+                        <li>Assistant IA intégré (API Claude) et connecteur MCP pour agir dans l'application</li>
+                        <li>Tests unitaires (Vitest) et de bout en bout (Playwright)</li>
+                    </ul>
+                    <ul class="etiquettes" aria-label="Technologies">
+                        <li>React</li><li>TypeScript</li><li>Node.js</li><li>Vite</li><li>Tailwind CSS</li><li>Playwright</li>
+                    </ul>
+                    <p class="depot">Code privé</p>
+                </article>
+                <span class="decor" aria-hidden="true" id="d2l1" data-connect-to="d2l2" data-x="-780" data-y="-240" data-z="-6380">React</span>
+                <span class="decor" aria-hidden="true" id="d2l2" data-connect-to="d2l3" data-x="-1050" data-y="120" data-z="-6800">Node.js</span>
+                <span class="decor" aria-hidden="true" id="d2l3" data-x="-640" data-y="330" data-z="-6220">AES-256</span>
+                <span class="decor" aria-hidden="true" id="d2r1" data-connect-to="d2r2" data-x="800" data-y="-290" data-z="-6450">TypeScript</span>
+                <span class="decor" aria-hidden="true" id="d2r2" data-connect-to="d2r3" data-x="1150" data-y="90" data-z="-6950">MCP</span>
+                <span class="decor" aria-hidden="true" id="d2r3" data-x="660" data-y="320" data-z="-6260">Playwright</span>
 
-                <div class="groupe" data-x="1000" data-y="100" data-z="-9600">
-                    <article class="card card-projet station" id="projet-darovideo">
-                        <p class="surtitre"><span class="numero">02</span>Projet personnel · 2026</p>
-                        <h3>DaRoVideo</h3>
-                        <p class="accroche">Un éditeur vidéo de bureau qu'une IA peut piloter</p>
-                        <p>Un logiciel de montage multipiste&nbsp;: couper, déplacer, cadrer, régler le volume, exporter en MP4. Il expose un serveur MCP&nbsp;: un assistant IA monte la vidéo dans l'application ouverte, et chaque modification apparaît en direct.</p>
-                        <ul class="points">
-                            <li>Cœur en Rust découpé en modules&nbsp;: modèle pur avec annuler / rétablir, moteur, médias, serveur MCP</li>
-                            <li>Transcription mot par mot (Whisper) et coupes placées dans les silences entre les mots</li>
-                            <li>Serveur local sécurisé&nbsp;: jeton obligatoire, accès limité à la machine et à certains dossiers</li>
-                            <li>Qualité suivie avec rustfmt, Clippy et des tests automatisés</li>
-                        </ul>
-                        <ul class="etiquettes" aria-label="Technologies">
-                            <li>Rust</li><li>Tauri</li><li>Svelte 5</li><li>TypeScript</li><li>FFmpeg</li><li>MCP</li>
-                        </ul>
-                        <p class="depot">Code privé</p>
-                    </article>
-                    <span class="decor" aria-hidden="true" data-x="-780" data-y="-230" data-z="-380">Rust</span>
-                    <span class="decor" aria-hidden="true" data-x="-940" data-y="150" data-z="-620">FFmpeg</span>
-                    <span class="decor" aria-hidden="true" data-x="-640" data-y="330" data-z="-220">Tauri</span>
-                    <span class="decor" aria-hidden="true" data-x="800" data-y="-280" data-z="-450">Svelte</span>
-                    <span class="decor" aria-hidden="true" data-x="960" data-y="110" data-z="-640">Whisper</span>
-                    <span class="decor" aria-hidden="true" data-x="660" data-y="320" data-z="-260">MCP</span>
-                </div>
+                <article class="card card-projet" id="projet-labpilot" data-x="0" data-y="0" data-z="-9000">
+                    <p class="surtitre"><span class="numero">02</span>SAE 3 · IUT de Laval · Équipe de 3 · 2026</p>
+                    <h3>LabPilot</h3>
+                    <p class="accroche">La gestion des expérimentations de laboratoires de recherche</p>
+                    <p>Une application web pour Le Mans Université&nbsp;: chacun des six rôles (enseignant, participant, gestionnaire, responsable d'équipe, directeur, administrateur) dispose de son propre espace pour suivre les expérimentations.</p>
+                    <ul class="points">
+                        <li>Architecture MVC en PHP&nbsp;: modèles, vues et contrôleurs séparés</li>
+                        <li>Connexion par identifiant ou par le SSO de l'université</li>
+                        <li>Base MySQL / MariaDB&nbsp;: scripts de création, vues et procédures stockées par rôle, version SQL Server</li>
+                        <li>Travail en équipe avec Git, déploiement sur le serveur de l'université</li>
+                    </ul>
+                    <ul class="etiquettes" aria-label="Technologies">
+                        <li>PHP</li><li>MySQL</li><li>MVC</li><li>SQL</li><li>HTML/CSS</li><li>Git</li>
+                    </ul>
+                    <p class="depot">Code privé (projet universitaire)</p>
+                </article>
+                <span class="decor" aria-hidden="true" id="d3l1" data-connect-to="d3l2" data-x="-780" data-y="-240" data-z="-9380">PHP</span>
+                <span class="decor" aria-hidden="true" id="d3l2" data-connect-to="d3l3" data-x="-1050" data-y="120" data-z="-9800">SSO</span>
+                <span class="decor" aria-hidden="true" id="d3l3" data-x="-640" data-y="330" data-z="-9220">MySQL</span>
+                <span class="decor" aria-hidden="true" id="d3r1" data-connect-to="d3r2" data-x="800" data-y="-290" data-z="-9450">MVC</span>
+                <span class="decor" aria-hidden="true" id="d3r2" data-connect-to="d3r3" data-x="1150" data-y="90" data-z="-9950">6 rôles</span>
+                <span class="decor" aria-hidden="true" id="d3r3" data-x="660" data-y="320" data-z="-9260">Équipe de 3</span>
 
-                <div class="groupe" data-x="-900" data-y="-300" data-z="-12800">
-                    <article class="card card-projet station" id="projet-labpilot">
-                        <p class="surtitre"><span class="numero">03</span>SAE 3 · IUT de Laval · Équipe de 3 · 2026</p>
-                        <h3>LabPilot</h3>
-                        <p class="accroche">La gestion des expérimentations de laboratoires de recherche</p>
-                        <p>Une application web pour Le Mans Université&nbsp;: chacun des six rôles (enseignant, participant, gestionnaire, responsable d'équipe, directeur, administrateur) dispose de son propre espace pour suivre les expérimentations.</p>
-                        <ul class="points">
-                            <li>Architecture MVC en PHP&nbsp;: modèles, vues et contrôleurs séparés</li>
-                            <li>Connexion par identifiant ou par le SSO de l'université</li>
-                            <li>Base MySQL / MariaDB&nbsp;: scripts de création, vues et procédures stockées par rôle, version SQL Server</li>
-                            <li>Travail en équipe avec Git, déploiement sur le serveur de l'université</li>
-                        </ul>
-                        <ul class="etiquettes" aria-label="Technologies">
-                            <li>PHP</li><li>MySQL</li><li>MVC</li><li>SQL</li><li>HTML/CSS</li><li>Git</li>
-                        </ul>
-                        <p class="depot">Code privé (projet universitaire)</p>
-                    </article>
-                    <span class="decor" aria-hidden="true" data-x="-780" data-y="-230" data-z="-380">PHP</span>
-                    <span class="decor" aria-hidden="true" data-x="-940" data-y="150" data-z="-620">SSO</span>
-                    <span class="decor" aria-hidden="true" data-x="-640" data-y="330" data-z="-220">MySQL</span>
-                    <span class="decor" aria-hidden="true" data-x="800" data-y="-280" data-z="-450">MVC</span>
-                    <span class="decor" aria-hidden="true" data-x="960" data-y="110" data-z="-640">6 rôles</span>
-                    <span class="decor" aria-hidden="true" data-x="660" data-y="320" data-z="-260">Équipe de 3</span>
-                </div>
+                <article class="card card-projet" id="projet-tierhub" data-x="0" data-y="0" data-z="-12000">
+                    <p class="surtitre"><span class="numero">03</span>Application Java · 2026</p>
+                    <h3>TierHub</h3>
+                    <p class="accroche">Créer et classer ses tier lists</p>
+                    <p>Une application de bureau pour créer des tier lists de textes ou d'images, les classer par glisser-déposer et les sauvegarder. Pour les jeux vidéo, elle va chercher toute seule les jaquettes grâce à l'API REST de RAWG.</p>
+                    <ul class="points">
+                        <li>Interface JavaFX (FXML) avec thèmes clair et sombre</li>
+                        <li>Appels HTTP à une API REST externe et lecture de ses réponses JSON</li>
+                        <li>Sauvegarde et chargement des tier lists en JSON avec Jackson</li>
+                        <li>Code organisé en modèle, services et contrôleurs, build Maven</li>
+                    </ul>
+                    <ul class="etiquettes" aria-label="Technologies">
+                        <li>Java</li><li>JavaFX</li><li>API REST</li><li>Jackson</li><li>Maven</li>
+                    </ul>
+                    <a class="bouton" href="https://github.com/bigmamalge/TierHub" target="_blank" rel="noopener">Voir le code sur GitHub ↗</a>
+                </article>
+                <span class="decor" aria-hidden="true" id="d4l1" data-connect-to="d4l2" data-x="-780" data-y="-240" data-z="-12380">Java</span>
+                <span class="decor" aria-hidden="true" id="d4l2" data-connect-to="d4l3" data-x="-1050" data-y="120" data-z="-12800">Maven</span>
+                <span class="decor" aria-hidden="true" id="d4l3" data-x="-640" data-y="330" data-z="-12220">JavaFX</span>
+                <span class="decor" aria-hidden="true" id="d4r1" data-connect-to="d4r2" data-x="800" data-y="-290" data-z="-12450">API REST</span>
+                <span class="decor" aria-hidden="true" id="d4r2" data-connect-to="d4r3" data-x="1150" data-y="90" data-z="-12950">FXML</span>
+                <span class="decor" aria-hidden="true" id="d4r3" data-x="660" data-y="320" data-z="-12260">JSON</span>
 
-                <div class="groupe" data-x="300" data-y="-650" data-z="-16000">
-                    <article class="card card-projet station" id="projet-tierhub">
-                        <p class="surtitre"><span class="numero">04</span>Application Java · 2026</p>
-                        <h3>TierHub</h3>
-                        <p class="accroche">Créer et classer ses tier lists</p>
-                        <p>Une application de bureau pour créer des tier lists de textes ou d'images, les classer par glisser-déposer et les sauvegarder. Pour les jeux vidéo, elle va chercher toute seule les jaquettes grâce à l'API REST de RAWG.</p>
-                        <ul class="points">
-                            <li>Interface JavaFX (FXML) avec thèmes clair et sombre</li>
-                            <li>Appels HTTP à une API REST externe et lecture de ses réponses JSON</li>
-                            <li>Sauvegarde et chargement des tier lists en JSON avec Jackson</li>
-                            <li>Code organisé en modèle, services et contrôleurs, build Maven</li>
-                        </ul>
-                        <ul class="etiquettes" aria-label="Technologies">
-                            <li>Java</li><li>JavaFX</li><li>API REST</li><li>Jackson</li><li>Maven</li>
-                        </ul>
-                        <a class="bouton" href="https://github.com/bigmamalge/TierHub" target="_blank" rel="noopener">Voir le code sur GitHub ↗</a>
-                    </article>
-                    <span class="decor" aria-hidden="true" data-x="-780" data-y="-230" data-z="-380">Java</span>
-                    <span class="decor" aria-hidden="true" data-x="-940" data-y="150" data-z="-620">Maven</span>
-                    <span class="decor" aria-hidden="true" data-x="-640" data-y="330" data-z="-220">JavaFX</span>
-                    <span class="decor" aria-hidden="true" data-x="800" data-y="-280" data-z="-450">API REST</span>
-                    <span class="decor" aria-hidden="true" data-x="960" data-y="110" data-z="-640">FXML</span>
-                    <span class="decor" aria-hidden="true" data-x="660" data-y="320" data-z="-260">JSON</span>
-                </div>
+                <section class="card card-autres" id="projet-autres" data-x="0" data-y="0" data-z="-15000">
+                    <p class="surtitre"><span class="numero">04</span>Et aussi</p>
+                    <h3>Autres projets</h3>
+                    <div class="mini-grille">
+                        <article class="mini">
+                            <h4>Plante ta graine</h4>
+                            <p class="mini-meta">C++ · Qt · Arduino</p>
+                            <p>Application Qt reliée à une carte Arduino par liaison série, qui interroge des capteurs (température, humidité) et affiche leurs mesures.</p>
+                        </article>
+                        <article class="mini">
+                            <h4>Imprimante braille</h4>
+                            <p class="mini-meta">C++ · Arduino · Électronique</p>
+                            <p>Création et programmation d'une imprimante braille, de l'intégration électronique jusqu'au code embarqué.</p>
+                        </article>
+                        <article class="mini">
+                            <h4>Serveur Minecraft</h4>
+                            <p class="mini-meta">Java · Python · HTML/CSS</p>
+                            <p>Conception et maintenance en équipe d'un serveur moddé, avec un panneau d'administration en Python (Tkinter, RCON).</p>
+                        </article>
+                        <article class="mini">
+                            <h4>Hön-e</h4>
+                            <p class="mini-meta">SAE 1 · HTML · CSS</p>
+                            <p>Site vitrine d'une marque de produits au miel&nbsp;: accueil, produits, partenaires.</p>
+                            <a class="mini-lien" href="https://github.com/bigmamalge/Hon-e" target="_blank" rel="noopener">Code sur GitHub ↗</a>
+                        </article>
+                        <article class="mini">
+                            <h4>Serveur LAMP</h4>
+                            <p class="mini-meta">Linux · Apache · MySQL · PHP · C</p>
+                            <p>Mise en place d'un serveur Linux, Apache, MySQL, PHP, avec des pages HTML/CSS et des programmes en C.</p>
+                        </article>
+                        <article class="mini">
+                            <h4>Base de données</h4>
+                            <p class="mini-meta">SQL · Java</p>
+                            <p>Modélisation d'une base SQL (MCD, MLD, MPD) et application Java pour l'exploiter.</p>
+                        </article>
+                        <article class="mini">
+                            <h4>Traitement de données</h4>
+                            <p class="mini-meta">Java · Algorithmique</p>
+                            <p>Application Java de traitement de données, centrée sur l'algorithmique.</p>
+                        </article>
+                    </div>
+                </section>
+                <span class="decor" aria-hidden="true" id="d5l1" data-connect-to="d5l2" data-x="-1300" data-y="-200" data-z="-15900">C++</span>
+                <span class="decor" aria-hidden="true" id="d5l2" data-x="-1150" data-y="250" data-z="-15650">Arduino</span>
+                <span class="decor" aria-hidden="true" id="d5r1" data-connect-to="d5r2" data-x="1250" data-y="-250" data-z="-15880">Linux</span>
+                <span class="decor" aria-hidden="true" id="d5r2" data-x="1150" data-y="220" data-z="-15650">Qt</span>
 
-                <div class="groupe" data-x="-700" data-y="200" data-z="-19200">
-                    <section class="card card-autres station" id="projet-autres">
-                        <p class="surtitre"><span class="numero">05</span>Et aussi</p>
-                        <h3>Autres projets</h3>
-                        <div class="mini-grille">
-                            <article class="mini">
-                                <h4>Plante ta graine</h4>
-                                <p class="mini-meta">C++ · Qt · Arduino</p>
-                                <p>Application Qt reliée à une carte Arduino par liaison série, qui interroge des capteurs (température, humidité) et affiche leurs mesures.</p>
-                            </article>
-                            <article class="mini">
-                                <h4>Imprimante braille</h4>
-                                <p class="mini-meta">C++ · Arduino · Électronique</p>
-                                <p>Création et programmation d'une imprimante braille, de l'intégration électronique jusqu'au code embarqué.</p>
-                            </article>
-                            <article class="mini">
-                                <h4>Serveur Minecraft</h4>
-                                <p class="mini-meta">Java · Python · HTML/CSS</p>
-                                <p>Conception et maintenance en équipe d'un serveur moddé, avec un panneau d'administration en Python (Tkinter, RCON).</p>
-                            </article>
-                            <article class="mini">
-                                <h4>Hön-e</h4>
-                                <p class="mini-meta">SAE 1 · HTML · CSS</p>
-                                <p>Site vitrine d'une marque de produits au miel&nbsp;: accueil, produits, partenaires.</p>
-                                <a class="mini-lien" href="https://github.com/bigmamalge/Hon-e" target="_blank" rel="noopener">Code sur GitHub ↗</a>
-                            </article>
-                            <article class="mini">
-                                <h4>Serveur LAMP</h4>
-                                <p class="mini-meta">Linux · Apache · MySQL · PHP · C</p>
-                                <p>Mise en place d'un serveur Linux, Apache, MySQL, PHP, avec des pages HTML/CSS et des programmes en C.</p>
-                            </article>
-                            <article class="mini">
-                                <h4>Base de données</h4>
-                                <p class="mini-meta">SQL · Java</p>
-                                <p>Modélisation d'une base SQL (MCD, MLD, MPD) et application Java pour l'exploiter.</p>
-                            </article>
-                            <article class="mini">
-                                <h4>Traitement de données</h4>
-                                <p class="mini-meta">Java · Algorithmique</p>
-                                <p>Application Java de traitement de données, centrée sur l'algorithmique.</p>
-                            </article>
-                        </div>
-                    </section>
-                    <span class="decor" aria-hidden="true" data-x="-1300" data-y="-200" data-z="-900">C++</span>
-                    <span class="decor" aria-hidden="true" data-x="-1150" data-y="250" data-z="-650">Arduino</span>
-                    <span class="decor" aria-hidden="true" data-x="1250" data-y="-250" data-z="-880">Linux</span>
-                    <span class="decor" aria-hidden="true" data-x="1150" data-y="220" data-z="-650">Qt</span>
-                </div>
-
-                <div class="groupe" data-x="800" data-y="500" data-z="-22400">
-                    <section class="card card-large station" id="competences">
-                        <h2>Compétences</h2>
-                        <div class="grille-2">
-                            <div class="bloc">
-                                <h4>Langages</h4>
-                                <ul class="etiquettes">
-                                    <li>Java</li><li>PHP</li><li>SQL</li><li>C</li><li>C++</li><li>Python</li><li>HTML / CSS</li><li>JavaScript / TypeScript</li>
-                                </ul>
-                            </div>
-                            <div class="bloc">
-                                <h4>Outils</h4>
-                                <ul class="etiquettes">
-                                    <li>Git · GitHub · GitLab</li><li>VS Code</li><li>IntelliJ</li><li>Eclipse</li><li>Qt</li><li>Figma</li><li>phpMyAdmin</li><li>SQL Server</li><li>Docker</li>
-                                </ul>
-                            </div>
-                            <div class="bloc">
-                                <h4>Méthodes</h4>
-                                <ul class="etiquettes">
-                                    <li>Architecture MVC</li><li>API REST</li><li>MCD / MLD / MPD</li><li>Tests automatisés</li><li>Cahier des charges</li><li>Gantt / PERT</li><li>Comptes rendus</li>
-                                </ul>
-                            </div>
-                            <div class="bloc">
-                                <h4>Langues</h4>
-                                <ul class="liste-langues">
-                                    <li><span>Anglais</span><span class="niveau">B2</span></li>
-                                    <li><span>Espagnol</span><span class="niveau">A2</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </section>
-                    <span class="decor" aria-hidden="true" data-x="-900" data-y="-230" data-z="-380">Git</span>
-                    <span class="decor" aria-hidden="true" data-x="-1080" data-y="150" data-z="-620">Docker</span>
-                    <span class="decor" aria-hidden="true" data-x="-740" data-y="330" data-z="-220">Figma</span>
-                    <span class="decor" aria-hidden="true" data-x="920" data-y="-280" data-z="-450">IntelliJ</span>
-                    <span class="decor" aria-hidden="true" data-x="1100" data-y="110" data-z="-640">SQL Server</span>
-                    <span class="decor" aria-hidden="true" data-x="760" data-y="320" data-z="-260">VS Code</span>
-                </div>
-
-                <div class="groupe" data-x="-500" data-y="-200" data-z="-25600">
-                    <section class="card card-large station" id="parcours">
-                        <h2>Parcours</h2>
-                        <div class="grille-2">
-                            <div class="bloc">
-                                <h4>Formation</h4>
-                                <ol class="frise">
-                                    <li>
-                                        <p class="frise-date">2025 → 2028</p>
-                                        <p class="frise-titre">BUT Informatique (Bac+3)</p>
-                                        <p class="frise-lieu">IUT de Laval · actuellement en 2<sup>e</sup> année</p>
-                                    </li>
-                                    <li>
-                                        <p class="frise-date">2025</p>
-                                        <p class="frise-titre">Baccalauréat STI2D</p>
-                                        <p class="frise-lieu">Lycée Réaumur, Laval · option Cinéma audiovisuel, mention Bien</p>
-                                    </li>
-                                </ol>
-                            </div>
-                            <div class="bloc">
-                                <h4>Expériences</h4>
-                                <ol class="frise">
-                                    <li>
-                                        <p class="frise-date">2 mois</p>
-                                        <p class="frise-titre">Conducteur de ligne de production</p>
-                                        <p class="frise-lieu">Fromagerie Lactalis, Craon · rigueur, respect des processus et travail en équipe en milieu industriel</p>
-                                    </li>
-                                    <li>
-                                        <p class="frise-date">Association</p>
-                                        <p class="frise-titre">Aide informatique</p>
-                                        <p class="frise-lieu">Aide auprès de personnes âgées pour régler leurs problèmes informatiques</p>
-                                    </li>
-                                </ol>
-                            </div>
-                        </div>
-                        <div class="interets">
-                            <h4>Centres d'intérêt</h4>
+                <section class="card card-large" id="competences" data-x="0" data-y="0" data-z="-18000">
+                    <h2>Compétences</h2>
+                    <div class="grille-2">
+                        <div class="bloc">
+                            <h4>Langages</h4>
                             <ul class="etiquettes">
-                                <li>Développement</li><li>Jeux vidéo</li><li>Course à pied</li><li>Impression 3D</li><li>Électronique</li>
+                                <li>Java</li><li>PHP</li><li>SQL</li><li>C</li><li>C++</li><li>Python</li><li>HTML / CSS</li><li>JavaScript / TypeScript</li>
                             </ul>
                         </div>
-                    </section>
-                    <span class="decor" aria-hidden="true" data-x="-900" data-y="-230" data-z="-380">IUT Laval</span>
-                    <span class="decor" aria-hidden="true" data-x="-1080" data-y="150" data-z="-620">Bac+3</span>
-                    <span class="decor" aria-hidden="true" data-x="-740" data-y="330" data-z="-220">STI2D</span>
-                    <span class="decor" aria-hidden="true" data-x="920" data-y="-280" data-z="-450">Lactalis</span>
-                    <span class="decor" aria-hidden="true" data-x="1100" data-y="110" data-z="-640">Mention Bien</span>
-                    <span class="decor" aria-hidden="true" data-x="760" data-y="320" data-z="-260">Course à pied</span>
-                </div>
+                        <div class="bloc">
+                            <h4>Outils</h4>
+                            <ul class="etiquettes">
+                                <li>Git · GitHub · GitLab</li><li>VS Code</li><li>IntelliJ</li><li>Eclipse</li><li>Qt</li><li>Figma</li><li>phpMyAdmin</li><li>SQL Server</li><li>Docker</li>
+                            </ul>
+                        </div>
+                        <div class="bloc bloc-large">
+                            <h4>Méthodes</h4>
+                            <ul class="etiquettes">
+                                <li>Architecture MVC</li><li>API REST</li><li>MCD / MLD / MPD</li><li>Tests automatisés</li><li>Cahier des charges</li><li>Gantt / PERT</li><li>Comptes rendus</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <span class="decor" aria-hidden="true" id="d6l1" data-connect-to="d6l2" data-x="-900" data-y="-240" data-z="-18380">Git</span>
+                <span class="decor" aria-hidden="true" id="d6l2" data-connect-to="d6l3" data-x="-1200" data-y="120" data-z="-18800">Docker</span>
+                <span class="decor" aria-hidden="true" id="d6l3" data-x="-740" data-y="330" data-z="-18220">Figma</span>
+                <span class="decor" aria-hidden="true" id="d6r1" data-connect-to="d6r2" data-x="920" data-y="-290" data-z="-18450">IntelliJ</span>
+                <span class="decor" aria-hidden="true" id="d6r2" data-connect-to="d6r3" data-x="1320" data-y="90" data-z="-18950">SQL Server</span>
+                <span class="decor" aria-hidden="true" id="d6r3" data-x="760" data-y="320" data-z="-18260">VS Code</span>
 
-                <div class="groupe" data-x="300" data-y="300" data-z="-28800">
-                    <section class="card card-moyenne station" id="contact">
-                        <h2>Contact</h2>
-                        <p class="contact-texte">Vous cherchez un stagiaire développeur, curieux et investi, <strong>du 12 avril au 2 juillet 2027</strong>&nbsp;? Écrivez-moi, je serai ravi d'échanger avec vous.</p>
-                        <div class="contact-mail">
-                            <a class="bouton bouton-plein bouton-mail" href="mailto:DaulnyMalone1@gmail.com">DaulnyMalone1@gmail.com</a>
-                            <button class="bouton" type="button" id="copier-mail" data-mail="DaulnyMalone1@gmail.com">Copier</button>
+                <section class="card card-large" id="but" data-x="0" data-y="0" data-z="-21000">
+                    <p class="surtitre"><span class="numero">BUT</span>ePortfolio · Le Mans Université</p>
+                    <h2>Compétences BUT · Année 1</h2>
+                    <p>Mon auto-évaluation de première année de BUT Informatique, apprentissage critique par apprentissage critique, avec le projet de base de données réalisé pour la compétence «&nbsp;Gérer&nbsp;».</p>
+                    <div class="but-grille">
+                        <a class="but-tuile" href="competences/#c1">
+                            <span class="but-code">C1</span>
+                            <span class="but-nom">Réaliser</span>
+                            <span class="but-barre" aria-hidden="true"><span class="but-acquis" style="width: 82.4%"></span><span class="but-en-cours" style="width: 17.6%"></span></span>
+                            <span class="but-chiffres">3 AC acquis sur 4</span>
+                        </a>
+                        <a class="but-tuile" href="competences/#c2">
+                            <span class="but-code">C2</span>
+                            <span class="but-nom">Optimiser</span>
+                            <span class="but-barre" aria-hidden="true"><span class="but-acquis" style="width: 80.0%"></span><span class="but-en-cours" style="width: 20.0%"></span></span>
+                            <span class="but-chiffres">3 AC acquis sur 3</span>
+                        </a>
+                        <a class="but-tuile" href="competences/#c3">
+                            <span class="but-code">C3</span>
+                            <span class="but-nom">Administrer</span>
+                            <span class="but-barre" aria-hidden="true"><span class="but-acquis" style="width: 75.0%"></span><span class="but-en-cours" style="width: 25.0%"></span></span>
+                            <span class="but-chiffres">3 AC acquis sur 4</span>
+                        </a>
+                        <a class="but-tuile" href="competences/#c4">
+                            <span class="but-code">C4</span>
+                            <span class="but-nom">Gérer</span>
+                            <span class="but-barre" aria-hidden="true"><span class="but-acquis" style="width: 100.0%"></span></span>
+                            <span class="but-chiffres">3 AC acquis sur 3</span>
+                        </a>
+                        <a class="but-tuile" href="competences/#c5">
+                            <span class="but-code">C5</span>
+                            <span class="but-nom">Conduire</span>
+                            <span class="but-barre" aria-hidden="true"><span class="but-acquis" style="width: 45.5%"></span><span class="but-en-cours" style="width: 54.5%"></span></span>
+                            <span class="but-chiffres">1 AC acquis sur 3</span>
+                        </a>
+                        <a class="but-tuile" href="competences/#c6">
+                            <span class="but-code">C6</span>
+                            <span class="but-nom">Collaborer</span>
+                            <span class="but-barre" aria-hidden="true"><span class="but-acquis" style="width: 64.3%"></span><span class="but-en-cours" style="width: 35.7%"></span></span>
+                            <span class="but-chiffres">3 AC acquis sur 4</span>
+                        </a>
+                    </div>
+                    <div class="but-pied">
+                        <p class="but-legende"><span class="but-acquis"></span>Critères acquis <span class="but-en-cours"></span>En cours d'acquisition</p>
+                        <a class="bouton bouton-plein" href="competences/">Voir le détail →</a>
+                    </div>
+                </section>
+                <span class="decor" aria-hidden="true" id="dbl1" data-connect-to="dbl2" data-x="-900" data-y="-240" data-z="-21380">Réaliser</span>
+                <span class="decor" aria-hidden="true" id="dbl2" data-connect-to="dbl3" data-x="-1200" data-y="120" data-z="-21800">Optimiser</span>
+                <span class="decor" aria-hidden="true" id="dbl3" data-x="-740" data-y="330" data-z="-21220">Administrer</span>
+                <span class="decor" aria-hidden="true" id="dbr1" data-connect-to="dbr2" data-x="920" data-y="-290" data-z="-21450">Gérer</span>
+                <span class="decor" aria-hidden="true" id="dbr2" data-connect-to="dbr3" data-x="1320" data-y="90" data-z="-21950">Conduire</span>
+                <span class="decor" aria-hidden="true" id="dbr3" data-x="760" data-y="320" data-z="-21260">Collaborer</span>
+
+                <section class="card card-large" id="parcours" data-x="0" data-y="0" data-z="-24000">
+                    <h2>Parcours</h2>
+                    <div class="grille-2">
+                        <div class="bloc">
+                            <h4>Formation</h4>
+                            <ol class="frise">
+                                <li>
+                                    <p class="frise-date">2025 → 2028</p>
+                                    <p class="frise-titre">BUT Informatique (Bac+3)</p>
+                                    <p class="frise-lieu">IUT de Laval · actuellement en 2<sup>e</sup> année</p>
+                                </li>
+                                <li>
+                                    <p class="frise-date">2025</p>
+                                    <p class="frise-titre">Baccalauréat STI2D</p>
+                                    <p class="frise-lieu">Lycée Réaumur, Laval · option Cinéma audiovisuel, mention Bien</p>
+                                </li>
+                            </ol>
                         </div>
-                        <div class="actions">
-                            <a class="bouton" href="https://github.com/bigmamalge" target="_blank" rel="noopener">GitHub ↗</a>
-                            <a class="bouton" href="cvVideo/">Mon CV vidéo</a>
+                        <div class="bloc">
+                            <h4>Expériences</h4>
+                            <ol class="frise">
+                                <li>
+                                    <p class="frise-date">2 mois</p>
+                                    <p class="frise-titre">Conducteur de ligne de production</p>
+                                    <p class="frise-lieu">Fromagerie Lactalis, Craon · rigueur, respect des processus et travail en équipe en milieu industriel</p>
+                                </li>
+                                <li>
+                                    <p class="frise-date">Association</p>
+                                    <p class="frise-titre">Aide informatique</p>
+                                    <p class="frise-lieu">Aide auprès de personnes âgées pour régler leurs problèmes informatiques</p>
+                                </li>
+                            </ol>
                         </div>
-                        <p class="pied">© 2026 Malone Daulny · Laval</p>
-                    </section>
-                    <span class="decor" aria-hidden="true" data-x="-780" data-y="-230" data-z="-380">À bientôt&nbsp;!</span>
-                    <span class="decor" aria-hidden="true" data-x="-940" data-y="150" data-z="-620">Laval</span>
-                    <span class="decor" aria-hidden="true" data-x="800" data-y="-280" data-z="-450">Stage 2027</span>
-                    <span class="decor" aria-hidden="true" data-x="660" data-y="320" data-z="-260">Back-end</span>
-                </div>
+                    </div>
+                    <div class="interets">
+                        <h4>Centres d'intérêt</h4>
+                        <ul class="etiquettes">
+                            <li>Développement</li><li>Jeux vidéo</li><li>Course à pied</li><li>Impression 3D</li><li>Électronique</li>
+                        </ul>
+                    </div>
+                </section>
+                <span class="decor" aria-hidden="true" id="d7l1" data-connect-to="d7l2" data-x="-900" data-y="-240" data-z="-24380">IUT Laval</span>
+                <span class="decor" aria-hidden="true" id="d7l2" data-connect-to="d7l3" data-x="-1200" data-y="120" data-z="-24800">Bac+3</span>
+                <span class="decor" aria-hidden="true" id="d7l3" data-x="-740" data-y="330" data-z="-24220">STI2D</span>
+                <span class="decor" aria-hidden="true" id="d7r1" data-connect-to="d7r2" data-x="920" data-y="-290" data-z="-24450">Lactalis</span>
+                <span class="decor" aria-hidden="true" id="d7r2" data-connect-to="d7r3" data-x="1320" data-y="90" data-z="-24950">Mention Bien</span>
+                <span class="decor" aria-hidden="true" id="d7r3" data-x="760" data-y="320" data-z="-24260">Course à pied</span>
+
+                <section class="card card-moyenne" id="contact" data-x="0" data-y="0" data-z="-27000">
+                    <h2>Contact</h2>
+                    <p class="contact-texte">Vous cherchez un stagiaire développeur, curieux et investi, <strong>du 12 avril au 2 juillet 2027</strong>&nbsp;? Écrivez-moi, je serai ravi d'échanger avec vous.</p>
+                    <div class="contact-mail">
+                        <a class="bouton bouton-plein bouton-mail" href="mailto:DaulnyMalone1@gmail.com">DaulnyMalone1@gmail.com</a>
+                        <button class="bouton" type="button" id="copier-mail" data-mail="DaulnyMalone1@gmail.com">Copier</button>
+                    </div>
+                    <div class="actions">
+                        <a class="bouton" href="https://www.linkedin.com/in/malone-daulny-455993392/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                        <a class="bouton" href="https://github.com/bigmamalge" target="_blank" rel="noopener">GitHub ↗</a>
+                        <a class="bouton" href="cvVideo/">Mon CV vidéo</a>
+                    </div>
+                    <p class="pied">© 2026 Malone Daulny · Laval</p>
+                </section>
+                <span class="decor" aria-hidden="true" id="d8l1" data-connect-to="d8l2" data-x="-780" data-y="-240" data-z="-27380">À bientôt&nbsp;!</span>
+                <span class="decor" aria-hidden="true" id="d8l2" data-x="-1050" data-y="120" data-z="-27800">Laval</span>
+                <span class="decor" aria-hidden="true" id="d8r1" data-connect-to="d8r3" data-x="800" data-y="-290" data-z="-27450">Stage 2027</span>
+                <span class="decor" aria-hidden="true" id="d8r3" data-x="660" data-y="320" data-z="-27260">Back-end</span>
 
             </div>
         </div>
@@ -391,6 +397,6 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
-    <script src="app.js" defer></script>
+    <script src="app.js?v=3" defer></script>
 </body>
 </html>
