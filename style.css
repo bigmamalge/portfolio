@@ -478,6 +478,75 @@ a {
     font-size: 0.8rem;
 }
 
+.mini-haute {
+    grid-row: span 2;
+}
+
+.mini-capture {
+    display: block;
+    margin: 0 0 12px;
+    border: 2px solid rgba(49, 24, 15, 0.14);
+    border-radius: 10px;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.mini-capture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+}
+
+.card-projet.avec-capture {
+    --largeur: 1060px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 32px;
+    align-items: center;
+}
+
+.capture {
+    margin: 0;
+}
+
+.capture a {
+    display: block;
+    border: 2px solid var(--encre);
+    border-radius: 14px;
+    overflow: hidden;
+    line-height: 0;
+    background: var(--fond);
+    box-shadow: 0 18px 36px -18px rgba(49, 24, 15, 0.4);
+    transition: box-shadow 0.25s ease;
+}
+
+.capture a:hover {
+    box-shadow: 0 18px 36px -14px rgba(163, 107, 70, 0.6);
+}
+
+.capture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.capture figcaption {
+    margin-top: 10px;
+    font-size: 0.78rem;
+    text-align: center;
+    color: var(--encre-douce);
+}
+
+@media (max-width: 900px) {
+    .card-projet.avec-capture {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+}
+
 .grille-2 {
     display: grid;
     grid-template-columns: 1fr 1fr;

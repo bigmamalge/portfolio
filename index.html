@@ -30,7 +30,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="stylesheet" href="style.css?v=6">
 
     <script>
     (function () {
@@ -122,74 +122,92 @@
 
                 <h2 class="chapitre" id="projets">Projets</h2>
 
-                <article class="card card-projet" id="projet-daro" data-x="0" data-y="0" data-z="-6000">
-                    <p class="surtitre"><span class="numero">01</span>Projet personnel · 2026</p>
-                    <h3>DaRo</h3>
-                    <p class="accroche">Mon espace de travail tout-en-un, façon Notion</p>
-                    <p>Une application web que j'utilise au quotidien&nbsp;: pages et éditeur par blocs, boîtes mail, notebooks Python, et un suivi de candidatures qui génère CV et lettres de motivation en PDF. C'est avec elle que je mène ma recherche de stage.</p>
-                    <ul class="points">
-                        <li>Serveur Node.js&nbsp;: comptes, double authentification, données chiffrées en <span class="insecable">AES-256-GCM</span></li>
-                        <li>Mails en IMAP / SMTP, Python dans le navigateur (Pyodide), transcription audio (Whisper)</li>
-                        <li>Assistant IA intégré (API Claude) et connecteur MCP pour agir dans l'application</li>
-                        <li>Tests unitaires (Vitest) et de bout en bout (Playwright)</li>
-                    </ul>
-                    <ul class="etiquettes" aria-label="Technologies">
-                        <li>React</li><li>TypeScript</li><li>Node.js</li><li>Vite</li><li>Tailwind CSS</li><li>Playwright</li>
-                    </ul>
-                    <p class="depot">Code privé</p>
+                <article class="card card-projet avec-capture" id="projet-daro" data-x="0" data-y="0" data-z="-6000">
+                    <div class="projet-texte">
+                        <p class="surtitre"><span class="numero">01</span>Projet personnel · 2026</p>
+                        <h3>DaRo</h3>
+                        <p class="accroche">Mon espace de travail tout-en-un, façon Notion</p>
+                        <p>Une application web que j'utilise au quotidien&nbsp;: pages et éditeur par blocs, boîtes mail, notebooks Python, et un suivi de candidatures qui génère CV et lettres de motivation en PDF. C'est avec elle que je mène ma recherche de stage.</p>
+                        <ul class="points">
+                            <li>Serveur Node.js&nbsp;: comptes, double authentification, données chiffrées en <span class="insecable">AES-256-GCM</span></li>
+                            <li>Mails en IMAP / SMTP, Python dans le navigateur (Pyodide), transcription audio (Whisper)</li>
+                            <li>Assistant IA intégré (API Claude) et connecteur MCP pour agir dans l'application</li>
+                            <li>Tests unitaires (Vitest) et de bout en bout (Playwright)</li>
+                        </ul>
+                        <ul class="etiquettes" aria-label="Technologies">
+                            <li>React</li><li>TypeScript</li><li>Node.js</li><li>Vite</li><li>Tailwind CSS</li><li>Playwright</li>
+                        </ul>
+                        <p class="depot">Code privé</p>
+                    </div>
+                    <figure class="capture">
+                        <a href="images/daro.webp" target="_blank" rel="noopener"><img src="images/daro.webp" alt="Capture de DaRo : le suivi de candidatures, avec les filtres par statut et les boutons pour générer lettre et CV" width="1200" height="750" decoding="async"></a>
+                        <figcaption>Le suivi de candidatures (données de démonstration)</figcaption>
+                    </figure>
                 </article>
-                <span class="decor" aria-hidden="true" id="d2l1" data-connect-to="d2l2" data-x="-780" data-y="-240" data-z="-6380">React</span>
-                <span class="decor" aria-hidden="true" id="d2l2" data-connect-to="d2l3" data-x="-1050" data-y="120" data-z="-6800">Node.js</span>
-                <span class="decor" aria-hidden="true" id="d2l3" data-x="-640" data-y="330" data-z="-6220">AES-256</span>
-                <span class="decor" aria-hidden="true" id="d2r1" data-connect-to="d2r2" data-x="800" data-y="-290" data-z="-6450">TypeScript</span>
-                <span class="decor" aria-hidden="true" id="d2r2" data-connect-to="d2r3" data-x="1150" data-y="90" data-z="-6950">MCP</span>
-                <span class="decor" aria-hidden="true" id="d2r3" data-x="660" data-y="320" data-z="-6260">Playwright</span>
+                <span class="decor" aria-hidden="true" id="d2l1" data-connect-to="d2l2" data-x="-960" data-y="-240" data-z="-6380">React</span>
+                <span class="decor" aria-hidden="true" id="d2l2" data-connect-to="d2l3" data-x="-1300" data-y="120" data-z="-6800">Node.js</span>
+                <span class="decor" aria-hidden="true" id="d2l3" data-x="-820" data-y="330" data-z="-6220">AES-256</span>
+                <span class="decor" aria-hidden="true" id="d2r1" data-connect-to="d2r2" data-x="980" data-y="-290" data-z="-6450">TypeScript</span>
+                <span class="decor" aria-hidden="true" id="d2r2" data-connect-to="d2r3" data-x="1350" data-y="90" data-z="-6950">MCP</span>
+                <span class="decor" aria-hidden="true" id="d2r3" data-x="840" data-y="320" data-z="-6260">Playwright</span>
 
-                <article class="card card-projet" id="projet-labpilot" data-x="0" data-y="0" data-z="-9000">
-                    <p class="surtitre"><span class="numero">02</span>SAE 3 · IUT de Laval · Équipe de 3 · 2026</p>
-                    <h3>LabPilot</h3>
-                    <p class="accroche">La gestion des expérimentations de laboratoires de recherche</p>
-                    <p>Une application web pour Le Mans Université&nbsp;: chacun des six rôles (enseignant, participant, gestionnaire, responsable d'équipe, directeur, administrateur) dispose de son propre espace pour suivre les expérimentations.</p>
-                    <ul class="points">
-                        <li>Architecture MVC en PHP&nbsp;: modèles, vues et contrôleurs séparés</li>
-                        <li>Connexion par identifiant ou par le SSO de l'université</li>
-                        <li>Base MySQL / MariaDB&nbsp;: scripts de création, vues et procédures stockées par rôle, version SQL Server</li>
-                        <li>Travail en équipe avec Git, déploiement sur le serveur de l'université</li>
-                    </ul>
-                    <ul class="etiquettes" aria-label="Technologies">
-                        <li>PHP</li><li>MySQL</li><li>MVC</li><li>SQL</li><li>HTML/CSS</li><li>Git</li>
-                    </ul>
-                    <p class="depot">Code privé (projet universitaire)</p>
+                <article class="card card-projet avec-capture" id="projet-labpilot" data-x="0" data-y="0" data-z="-9000">
+                    <div class="projet-texte">
+                        <p class="surtitre"><span class="numero">02</span>SAE 3 · IUT de Laval · Équipe de 3 · 2026</p>
+                        <h3>LabPilot</h3>
+                        <p class="accroche">La gestion des expérimentations de laboratoires de recherche</p>
+                        <p>Une application web pour Le Mans Université&nbsp;: chacun des six rôles (enseignant, participant, gestionnaire, responsable d'équipe, directeur, administrateur) dispose de son propre espace pour suivre les expérimentations.</p>
+                        <ul class="points">
+                            <li>Architecture MVC en PHP&nbsp;: modèles, vues et contrôleurs séparés</li>
+                            <li>Connexion par identifiant ou par le SSO de l'université</li>
+                            <li>Base MySQL / MariaDB&nbsp;: scripts de création, vues et procédures stockées par rôle, version SQL Server</li>
+                            <li>Travail en équipe avec Git, déploiement sur le serveur de l'université</li>
+                        </ul>
+                        <ul class="etiquettes" aria-label="Technologies">
+                            <li>PHP</li><li>MySQL</li><li>MVC</li><li>SQL</li><li>HTML/CSS</li><li>Git</li>
+                        </ul>
+                        <p class="depot">Code privé (projet universitaire)</p>
+                    </div>
+                    <figure class="capture">
+                        <a href="images/labpilot.webp" target="_blank" rel="noopener"><img src="images/labpilot.webp" alt="Capture de LabPilot : la page Statistiques de l'espace enseignant, avec indicateurs, courbe des inscriptions et répartition des participants" width="1200" height="750" decoding="async"></a>
+                        <figcaption>L'espace enseignant, page Statistiques (données de test)</figcaption>
+                    </figure>
                 </article>
-                <span class="decor" aria-hidden="true" id="d3l1" data-connect-to="d3l2" data-x="-780" data-y="-240" data-z="-9380">PHP</span>
-                <span class="decor" aria-hidden="true" id="d3l2" data-connect-to="d3l3" data-x="-1050" data-y="120" data-z="-9800">SSO</span>
-                <span class="decor" aria-hidden="true" id="d3l3" data-x="-640" data-y="330" data-z="-9220">MySQL</span>
-                <span class="decor" aria-hidden="true" id="d3r1" data-connect-to="d3r2" data-x="800" data-y="-290" data-z="-9450">MVC</span>
-                <span class="decor" aria-hidden="true" id="d3r2" data-connect-to="d3r3" data-x="1150" data-y="90" data-z="-9950">6 rôles</span>
-                <span class="decor" aria-hidden="true" id="d3r3" data-x="660" data-y="320" data-z="-9260">Équipe de 3</span>
+                <span class="decor" aria-hidden="true" id="d3l1" data-connect-to="d3l2" data-x="-960" data-y="-240" data-z="-9380">PHP</span>
+                <span class="decor" aria-hidden="true" id="d3l2" data-connect-to="d3l3" data-x="-1300" data-y="120" data-z="-9800">SSO</span>
+                <span class="decor" aria-hidden="true" id="d3l3" data-x="-820" data-y="330" data-z="-9220">MySQL</span>
+                <span class="decor" aria-hidden="true" id="d3r1" data-connect-to="d3r2" data-x="980" data-y="-290" data-z="-9450">MVC</span>
+                <span class="decor" aria-hidden="true" id="d3r2" data-connect-to="d3r3" data-x="1350" data-y="90" data-z="-9950">6 rôles</span>
+                <span class="decor" aria-hidden="true" id="d3r3" data-x="840" data-y="320" data-z="-9260">Équipe de 3</span>
 
-                <article class="card card-projet" id="projet-tierhub" data-x="0" data-y="0" data-z="-12000">
-                    <p class="surtitre"><span class="numero">03</span>Application Java · 2026</p>
-                    <h3>TierHub</h3>
-                    <p class="accroche">Créer et classer ses tier lists</p>
-                    <p>Une application de bureau pour créer des tier lists de textes ou d'images, les classer par glisser-déposer et les sauvegarder. Pour les jeux vidéo, elle va chercher toute seule les jaquettes grâce à l'API REST de RAWG.</p>
-                    <ul class="points">
-                        <li>Interface JavaFX (FXML) avec thèmes clair et sombre</li>
-                        <li>Appels HTTP à une API REST externe et lecture de ses réponses JSON</li>
-                        <li>Sauvegarde et chargement des tier lists en JSON avec Jackson</li>
-                        <li>Code organisé en modèle, services et contrôleurs, build Maven</li>
-                    </ul>
-                    <ul class="etiquettes" aria-label="Technologies">
-                        <li>Java</li><li>JavaFX</li><li>API REST</li><li>Jackson</li><li>Maven</li>
-                    </ul>
-                    <a class="bouton" href="https://github.com/bigmamalge/TierHub" target="_blank" rel="noopener">Voir le code sur GitHub ↗</a>
+                <article class="card card-projet avec-capture" id="projet-tierhub" data-x="0" data-y="0" data-z="-12000">
+                    <div class="projet-texte">
+                        <p class="surtitre"><span class="numero">03</span>Application Java · 2026</p>
+                        <h3>TierHub</h3>
+                        <p class="accroche">Créer et classer ses tier lists</p>
+                        <p>Une application de bureau pour créer des tier lists de textes ou d'images, les classer par glisser-déposer et les sauvegarder. Pour les jeux vidéo, elle va chercher toute seule les jaquettes grâce à l'API REST de RAWG.</p>
+                        <ul class="points">
+                            <li>Interface JavaFX (FXML) avec thèmes clair et sombre</li>
+                            <li>Appels HTTP à une API REST externe et lecture de ses réponses JSON</li>
+                            <li>Sauvegarde et chargement des tier lists en JSON avec Jackson</li>
+                            <li>Code organisé en modèle, services et contrôleurs, build Maven</li>
+                        </ul>
+                        <ul class="etiquettes" aria-label="Technologies">
+                            <li>Java</li><li>JavaFX</li><li>API REST</li><li>Jackson</li><li>Maven</li>
+                        </ul>
+                        <a class="bouton" href="https://github.com/bigmamalge/TierHub" target="_blank" rel="noopener">Voir le code sur GitHub ↗</a>
+                    </div>
+                    <figure class="capture">
+                        <a href="images/tierhub.webp" target="_blank" rel="noopener"><img src="images/tierhub.webp" alt="Capture de TierHub : une tier list de fruits classés dans les rangs S et A, avec la réserve d'éléments en dessous" width="1200" height="968" decoding="async"></a>
+                        <figcaption>Une tier list en cours de classement</figcaption>
+                    </figure>
                 </article>
-                <span class="decor" aria-hidden="true" id="d4l1" data-connect-to="d4l2" data-x="-780" data-y="-240" data-z="-12380">Java</span>
-                <span class="decor" aria-hidden="true" id="d4l2" data-connect-to="d4l3" data-x="-1050" data-y="120" data-z="-12800">Maven</span>
-                <span class="decor" aria-hidden="true" id="d4l3" data-x="-640" data-y="330" data-z="-12220">JavaFX</span>
-                <span class="decor" aria-hidden="true" id="d4r1" data-connect-to="d4r2" data-x="800" data-y="-290" data-z="-12450">API REST</span>
-                <span class="decor" aria-hidden="true" id="d4r2" data-connect-to="d4r3" data-x="1150" data-y="90" data-z="-12950">FXML</span>
-                <span class="decor" aria-hidden="true" id="d4r3" data-x="660" data-y="320" data-z="-12260">JSON</span>
+                <span class="decor" aria-hidden="true" id="d4l1" data-connect-to="d4l2" data-x="-960" data-y="-240" data-z="-12380">Java</span>
+                <span class="decor" aria-hidden="true" id="d4l2" data-connect-to="d4l3" data-x="-1300" data-y="120" data-z="-12800">Maven</span>
+                <span class="decor" aria-hidden="true" id="d4l3" data-x="-820" data-y="330" data-z="-12220">JavaFX</span>
+                <span class="decor" aria-hidden="true" id="d4r1" data-connect-to="d4r2" data-x="980" data-y="-290" data-z="-12450">API REST</span>
+                <span class="decor" aria-hidden="true" id="d4r2" data-connect-to="d4r3" data-x="1350" data-y="90" data-z="-12950">FXML</span>
+                <span class="decor" aria-hidden="true" id="d4r3" data-x="840" data-y="320" data-z="-12260">JSON</span>
 
                 <section class="card card-autres" id="projet-autres" data-x="0" data-y="0" data-z="-15000">
                     <p class="surtitre"><span class="numero">04</span>Et aussi</p>
@@ -210,7 +228,8 @@
                             <p class="mini-meta">Java · Python · HTML/CSS</p>
                             <p>Conception et maintenance en équipe d'un serveur moddé, avec un panneau d'administration en Python (Tkinter, RCON).</p>
                         </article>
-                        <article class="mini">
+                        <article class="mini mini-haute">
+                            <a class="mini-capture" href="images/hone.webp" target="_blank" rel="noopener"><img src="images/hone.webp" alt="Capture de la page d'accueil du site Hön-e, avec son logo abeille et ses produits phares" width="1200" height="750" decoding="async"></a>
                             <h4>Hön-e</h4>
                             <p class="mini-meta">SAE 1 · HTML · CSS</p>
                             <p>Site vitrine d'une marque de produits au miel&nbsp;: accueil, produits, partenaires.</p>
@@ -394,6 +413,6 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
-    <script src="app.js?v=5" defer></script>
+    <script src="app.js?v=6" defer></script>
 </body>
 </html>
