@@ -432,16 +432,6 @@ a {
     50%      { transform: translateY(5px); }
 }
 
-.citation {
-    margin: 0 0 18px;
-    padding: 4px 0 4px 18px;
-    border-left: 4px solid var(--accent-clair);
-    font-weight: 600;
-    font-size: 1.15rem;
-    line-height: 1.5;
-    color: var(--encre);
-}
-
 .card-moyenne .etiquettes {
     margin-top: 18px;
 }
@@ -703,6 +693,7 @@ html.mode-3d .scene {
     perspective: 800px;
     overflow: hidden;
     overflow: clip;
+    pointer-events: none;
 }
 
 html.mode-3d .camera,
@@ -710,6 +701,7 @@ html.mode-3d .world {
     position: absolute;
     inset: 0;
     transform-style: preserve-3d;
+    pointer-events: none;
 }
 
 html.mode-3d .card,
@@ -723,6 +715,7 @@ html.mode-3d .line {
 html.mode-3d .card {
     width: min(var(--largeur), calc(100vw - 32px));
     opacity: 0;
+    pointer-events: auto;
 }
 
 html.mode-3d .decor,

@@ -254,7 +254,7 @@
                 opacite = Math.round(opacite * 100) / 100;
                 if (objet.card) {
                     const distance = objet.zs[0] + avancementCamera;
-                    const cliquable = distance > -600 && distance < 120;
+                    const cliquable = distance > -2900 && distance < 120;
                     if (cliquable !== objet.cliquable) {
                         objet.cliquable = cliquable;
                         objet.el.style.pointerEvents = cliquable ? 'auto' : 'none';
@@ -356,6 +356,10 @@
         function surFocus(event) {
             const card = event.target.closest && event.target.closest('.card');
             if (!card) return;
+            try {
+                if (!event.target.matches(':focus-visible')) return;
+            } catch (erreur) {
+            }
             const index = cards.indexOf(card);
             if (index !== -1 && index !== indexCourant()) aller(index, !mouvementReduit.matches);
         }
@@ -451,6 +455,11 @@
         cible.focus({ preventScroll: true });
     });
 
+    window.addEventListener('hashchange', () => {
+        const cible = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        if (cible) allerA(cible, false);
+    });
+
     let rafPrevu = false;
     window.addEventListener('scroll', () => {
         if (vue3D || rafPrevu) return;
@@ -465,19 +474,6 @@
         if (!vue3D) majHauteurBarre();
     });
 
-    const boutonCopier = document.getElementById('copier-mail');
-    boutonCopier.addEventListener('click', async () => {
-        try {
-            await navigator.clipboard.writeText(boutonCopier.dataset.mail);
-            boutonCopier.textContent = 'Copié !';
-        } catch (erreur) {
-            boutonCopier.textContent = 'Copie impossible';
-        }
-        setTimeout(() => {
-            boutonCopier.textContent = 'Copier';
-        }, 2000);
-    });
-
     majHauteurBarre();
 
     if (!gsapDispo()) {
@@ -489,7 +485,14 @@
     if (racine.classList.contains('mode-3d')) {
         vue3D = creerVue3D();
         const cible = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-        if (cible) vue3D.aller(indexCartePour(cible), false);
+        if (cible) {
+            vue3D.aller(indexCartePour(cible), false);
+            if (document.readyState !== 'complete') {
+                window.addEventListener('load', () => {
+                    if (vue3D) vue3D.aller(indexCartePour(cible), false);
+                }, { once: true });
+            }
+        }
     } else {
         demarrerClassique();
         majEtatClassique();
