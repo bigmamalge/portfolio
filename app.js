@@ -474,6 +474,45 @@
         if (!vue3D) majHauteurBarre();
     });
 
+    const boutonMail = document.getElementById('copier-mail');
+    let minuterieMail = null;
+
+    function copierTexte(texte) {
+        if (navigator.clipboard && window.isSecureContext) {
+            return navigator.clipboard.writeText(texte);
+        }
+        return new Promise((resoudre, rejeter) => {
+            const zone = document.createElement('textarea');
+            zone.value = texte;
+            zone.setAttribute('readonly', '');
+            zone.style.position = 'fixed';
+            zone.style.opacity = '0';
+            document.body.appendChild(zone);
+            zone.select();
+            const reussi = document.execCommand('copy');
+            zone.remove();
+            if (reussi) resoudre();
+            else rejeter(new Error('copie'));
+        });
+    }
+
+    boutonMail.addEventListener('click', () => {
+        const adresse = boutonMail.dataset.mail;
+        boutonMail.style.minWidth = boutonMail.offsetWidth + 'px';
+        copierTexte(adresse)
+            .then(() => {
+                boutonMail.textContent = 'Adresse copiée ✓';
+            })
+            .catch(() => {
+                boutonMail.textContent = 'Copie impossible';
+            });
+        clearTimeout(minuterieMail);
+        minuterieMail = setTimeout(() => {
+            boutonMail.textContent = adresse;
+            boutonMail.style.minWidth = '';
+        }, 2000);
+    });
+
     majHauteurBarre();
 
     if (!gsapDispo()) {
